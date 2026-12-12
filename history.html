@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#073b78">
+<title>Our Story | UNIQUE UNIFORM</title>
+<style>
+:root{--navy:#073b78;--blue:#1261a8;--mist:#dce3ed;--ink:#102b4c;--muted:#5e6d7e}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.7;background:#fff}
+a{text-decoration:none;color:inherit}.container{width:min(1000px,92%);margin:auto}
+header{border-bottom:1px solid #e8eef5;background:#fff}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.1em;color:var(--navy)}.brand small{display:block;font-size:9px;letter-spacing:.17em;color:#77879a}.back{font-weight:800;color:var(--blue)}
+.hero{padding:85px 0 70px;background:linear-gradient(130deg,#073b78,#1261a8);color:#fff;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:400px;height:400px;border:30px solid #ffffff20;border-radius:50%;right:-130px;top:-220px}.kicker{text-transform:uppercase;letter-spacing:.18em;font-weight:900;font-size:11px;color:#bddcff}.hero h1{font-size:clamp(42px,7vw,70px);line-height:1;margin:18px 0;letter-spacing:-.05em}.hero p{max-width:650px;color:#e0edfb;font-size:18px}
+main{padding:70px 0}.intro{max-width:760px;margin:0 auto 55px;text-align:center}.intro h2,.timeline-title{color:var(--navy);font-size:34px;line-height:1.15;letter-spacing:-.04em}.intro p{color:var(--muted)}
+.timeline{max-width:760px;margin:auto;position:relative;padding-left:35px}.timeline:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:var(--mist);border-radius:3px}.event{position:relative;margin:0 0 30px;padding:24px 26px;border:1px solid #e8eef5;border-radius:18px;box-shadow:0 12px 35px #073b780c}.event:before{content:"";position:absolute;left:-34px;top:30px;width:15px;height:15px;border-radius:50%;background:var(--blue);border:4px solid #eaf2fb}.event h3{margin:0 0 8px;color:var(--navy);font-size:20px}.event p{margin:0;color:var(--muted)}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:55px}.value{background:#f5f8fc;padding:23px;border-radius:17px}.value strong{color:var(--navy);display:block;margin-bottom:6px}.value span{font-size:14px;color:var(--muted)}
+.cta{margin-top:60px;padding:35px;border-radius:22px;background:#073b78;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.cta p{margin:5px 0 0;color:#d8e8f8}.btn{display:inline-block;background:#fff;color:var(--navy);padding:12px 20px;border-radius:999px;font-weight:900}
+footer{background:#062d5c;color:#d5e4f4;padding:25px 0;font-size:12px;text-align:center}
+@media(max-width:650px){.values{grid-template-columns:1fr}.hero{padding:65px 0}.intro h2,.timeline-title{font-size:29px}.cta{padding:25px}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="brand" href="index.html"><img src="images/unique-uniform-logo.png" alt="" style="width:38px;height:38px;object-fit:contain;vertical-align:middle;margin-right:9px"> UNIQUE UNIFORM<small>OUTFITTING THE NEXT GENERATION OF LEADERS</small></a><a class="back" href="index.html">← Back to Home</a></div></header>
+<section class="hero"><div class="container"><div class="kicker">Our journey</div><h1>A family business.<br>A promise of confidence.</h1><p>Serving students, businesses and organizations with uniform solutions in Bihar since 2010.</p></div></section>
+<main class="container">
+  <div class="intro"><div class="kicker" style="color:#1261a8">The UNIQUE UNIFORM story</div><h2>Built around comfort, confidence and community.</h2><p>UNIQUE UNIFORM is a family-owned and operated business that has been serving the community since 2010. Our aim is to help everyone feel confident and comfortable in their uniform, with a wide choice of styles and sizes and helpful service.</p></div>
+  <h2 class="timeline-title" style="text-align:center">What matters to us</h2>
+  <div class="timeline">
+    <article class="event"><h3>2010 — Our journey began</h3><p>As shared on our original blog, UNIQUE UNIFORM has been serving the community since 2010 as a family-owned and operated business.</p></article>
+    <article class="event"><h3>Uniforms for schools and organizations</h3><p>Our range serves schools, businesses and other organizations, with different styles and sizes to help customers find a suitable uniform.</p></article>
+    <article class="event"><h3>Quality and affordability</h3><p>We are committed to offering quality products and services at affordable prices, with materials and construction intended for lasting use.</p></article>
+    <article class="event"><h3>Customization and personal service</h3><p>We offer customization options and help customers choose uniform options that suit their needs. Customers can visit our stores or enquire about an appointment.</p></article>
+    <article class="event"><h3>Serving communities across Bihar</h3><p>Our store information lists locations in Buxar, Jagdishpur, Dumraon and Bihiya, so customers can connect with a nearby UNIQUE UNIFORM store.</p></article>
+  </div>
+  <div class="values">
+    <div class="value"><strong>Quality</strong><span>Products selected with comfort and durability in mind.</span></div>
+    <div class="value"><strong>Affordable choices</strong><span>Uniform options for different needs and budgets.</span></div>
+    <div class="value"><strong>Customization</strong><span>Options to make uniforms fit your institution's requirements.</span></div>
+  </div>
+  <div class="cta"><div><strong>Thank you for being part of our journey.</strong><p>Visit a store or contact our team to know more.</p></div><a class="btn" href="index.html#locations">Find a store</a></div>
+</main>
+<footer><div class="container">© <span id="year"></span> UNIQUE UNIFORM · <a href="index.html">Home</a></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
